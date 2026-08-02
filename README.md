@@ -54,3 +54,4 @@ This section will be updated as features are added:
 - [ ] Pick and integrate an LLM provider (OpenAI / Anthropic / other)
 - [ ] Wire first real LLM call through `traced_llm_call`
 - [ ] Add cost/usage dashboards or alerts in Langfuse
+build something MEANINGFUL before it's too late
